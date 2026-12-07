@@ -1,7 +1,7 @@
 {
   "plugins": {
     "bailian-enhanced-search": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -11,7 +11,7 @@
       }
     },
     "dashscope-websearch": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -21,7 +21,7 @@
       }
     },
     "dingtalk-aitable-oauth": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -31,7 +31,7 @@
       }
     },
     "glm-web-reader": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -41,7 +41,7 @@
       }
     },
     "glm-web-search": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -51,7 +51,7 @@
       }
     },
     "glm-zread": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -61,7 +61,7 @@
       }
     },
     "tencent-docs": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -71,7 +71,7 @@
       }
     },
     "tencent-yuanbao-search": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -81,7 +81,7 @@
       }
     },
     "wps-365-calendar": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -91,7 +91,7 @@
       }
     },
     "wps-365-dbsheet": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -101,7 +101,7 @@
       }
     },
     "wps-365-docs": {
-      "sha": "9e985ee10ba6286393074799c715a5bcccad3777",
+      "sha": "302102f3b40f93f8006722d5a21dadf7864160e5",
       "components": {
         "mcpServers": [
           {
@@ -251,7 +251,7 @@
       }
     },
     "aihc-eval": {
-      "sha": "8467425a7707abec536a1b2a18fbcb8e6c45d0ed",
+      "sha": "52124f9971981394bada1a8daeb77f323d4d685b",
       "components": {
         "skills": [
           {
@@ -270,7 +270,7 @@
       }
     },
     "aihc-eval-openapi": {
-      "sha": "8467425a7707abec536a1b2a18fbcb8e6c45d0ed",
+      "sha": "52124f9971981394bada1a8daeb77f323d4d685b",
       "components": {
         "skills": [
           {

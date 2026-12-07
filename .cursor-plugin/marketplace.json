@@ -292,7 +292,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/baidubce/aihc-plugins",
-        "sha": "8467425a7707abec536a1b2a18fbcb8e6c45d0ed",
+        "sha": "52124f9971981394bada1a8daeb77f323d4d685b",
         "path": "plugins/aihc-eval"
       },
       "description": "百度智能云：百舸模型评测工具集：覆盖具身评测的模型侧与评测集侧接入——把自定义推理服务改造成可用的 Model Server、把自定义 benchmark 镜像接入评测；并附带空闲卡队列查询与开发机全生命周期管理（建机、SSH 连接、保存镜像、清理与删除）。",
@@ -306,7 +306,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/baidubce/aihc-plugins",
-        "sha": "8467425a7707abec536a1b2a18fbcb8e6c45d0ed",
+        "sha": "52124f9971981394bada1a8daeb77f323d4d685b",
         "path": "plugins/aihc-eval-openapi"
       },
       "description": "百度智能云：百舸具身评测 OpenAPI 实践：以苏州地域为例，给出评测任务的调用顺序、签名与幂等、CreateEmbodiedEval 请求体（预置模型、自有权重、自有镜像、全托管资源池）、结果与回放视频读取和常见报错排查。",
