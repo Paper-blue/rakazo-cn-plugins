@@ -1,7 +1,7 @@
 {
   "plugins": {
     "bailian-enhanced-search": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -11,7 +11,7 @@
       }
     },
     "dashscope-websearch": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -21,7 +21,7 @@
       }
     },
     "dingtalk-aitable-oauth": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -31,7 +31,7 @@
       }
     },
     "glm-web-reader": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -41,7 +41,7 @@
       }
     },
     "glm-web-search": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -51,7 +51,7 @@
       }
     },
     "glm-zread": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -61,7 +61,7 @@
       }
     },
     "tencent-docs": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -71,7 +71,7 @@
       }
     },
     "tencent-yuanbao-search": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -81,7 +81,7 @@
       }
     },
     "wps-365-calendar": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -91,7 +91,7 @@
       }
     },
     "wps-365-dbsheet": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -101,7 +101,7 @@
       }
     },
     "wps-365-docs": {
-      "sha": "cbbff2db55c1e21b8ea3fcf31d1083b43b4cb484",
+      "sha": "86670d4f953019e23971ae44221776164ec76689",
       "components": {
         "mcpServers": [
           {
@@ -111,7 +111,7 @@
       }
     },
     "volcengine-core": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -136,12 +136,15 @@
         "mcpServers": [
           {
             "description": "http"
+          },
+          {
+            "description": "http"
           }
         ]
       }
     },
     "volcengine-ark": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -151,7 +154,7 @@
       }
     },
     "volcengine-storage": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -167,7 +170,7 @@
       }
     },
     "volcengine-database": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -180,7 +183,7 @@
       }
     },
     "volcengine-containers-middleware": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -190,7 +193,7 @@
       }
     },
     "volcengine-security": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -203,7 +206,7 @@
       }
     },
     "volcengine-identity-access-control": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -213,7 +216,7 @@
       }
     },
     "volcengine-service-support": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
           {
@@ -241,9 +244,18 @@
       }
     },
     "volcengine-network": {
-      "sha": "a338a1ecb9008b69411281f0d1705d3326abe2b6",
+      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
       "components": {
         "skills": [
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
           {
             "description": "skill"
           }
@@ -302,7 +314,7 @@
       }
     },
     "writing-zh": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
           {
@@ -321,12 +333,9 @@
       }
     },
     "dev-tools": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
-          {
-            "description": "skill"
-          },
           {
             "description": "skill"
           },
@@ -358,7 +367,7 @@
       }
     },
     "agents-dev": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
           {
@@ -375,62 +384,12 @@
           },
           {
             "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          }
-        ]
-      }
-    },
-    "plugin-dev": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
-      "components": {
-        "skills": [
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          }
-        ],
-        "agents": [
-          {
-            "description": "agent"
-          },
-          {
-            "description": "agent"
-          },
-          {
-            "description": "agent"
-          }
-        ],
-        "commands": [
-          {
-            "description": "command"
           }
         ]
       }
     },
     "claude-md-management": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
           {
@@ -445,7 +404,7 @@
       }
     },
     "hookify": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
           {
@@ -474,55 +433,9 @@
       }
     },
     "cloudflare-email": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
-          {
-            "description": "skill"
-          }
-        ]
-      }
-    },
-    "taste-skill": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
-      "components": {
-        "skills": [
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
           {
             "description": "skill"
           }
@@ -530,7 +443,7 @@
       }
     },
     "semantic-linter": {
-      "sha": "cbc1fa05add0dc20c1b298a6302b28476885fbbf",
+      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
       "components": {
         "skills": [
           {
@@ -560,7 +473,7 @@
       }
     },
     "cloudbase-skills": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -570,7 +483,7 @@
       }
     },
     "github": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -607,7 +520,7 @@
       }
     },
     "video-agent-kit": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -687,7 +600,7 @@
       }
     },
     "autoresearch": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -717,7 +630,7 @@
       }
     },
     "gitlab": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -733,7 +646,7 @@
       }
     },
     "alibaba-cloud-cli": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -746,7 +659,7 @@
       }
     },
     "lark-cli": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -759,7 +672,7 @@
       }
     },
     "tencent-meeting-cli": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -772,7 +685,7 @@
       }
     },
     "dingtalk-cli": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -785,7 +698,7 @@
       }
     },
     "wecom-cli": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -798,7 +711,7 @@
       }
     },
     "hexin": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "mcpServers": [
           {
@@ -820,7 +733,7 @@
       }
     },
     "wind": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "mcpServers": [
           {
@@ -848,7 +761,7 @@
       }
     },
     "tianyancha": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "mcpServers": [
           {
@@ -858,7 +771,7 @@
       }
     },
     "sec-search": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "mcpServers": [
           {
@@ -868,7 +781,7 @@
       }
     },
     "finance": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -908,7 +821,7 @@
       }
     },
     "finance-search": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "mcpServers": [
           {
@@ -918,7 +831,7 @@
       }
     },
     "obsidian": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -952,7 +865,7 @@
       }
     },
     "hyper3d-rodin": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -967,7 +880,7 @@
       }
     },
     "zcode-mcp-app-dev": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -977,7 +890,7 @@
       }
     },
     "excalidraw": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -987,7 +900,7 @@
       }
     },
     "photocraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -997,7 +910,7 @@
       }
     },
     "vectorcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1007,7 +920,7 @@
       }
     },
     "pdfcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1017,7 +930,7 @@
       }
     },
     "designcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1027,7 +940,7 @@
       }
     },
     "wordcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1037,7 +950,7 @@
       }
     },
     "gridcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1047,7 +960,7 @@
       }
     },
     "deckcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1057,7 +970,7 @@
       }
     },
     "cadcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1067,7 +980,7 @@
       }
     },
     "soundcraft": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "commands": [
           {
@@ -1077,7 +990,7 @@
       }
     },
     "tripo-3d": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1095,7 +1008,7 @@
       }
     },
     "kicad": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1105,7 +1018,7 @@
       }
     },
     "jupyter-notebook": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1115,7 +1028,7 @@
       }
     },
     "typst-workbench": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1125,7 +1038,7 @@
       }
     },
     "zotero": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1135,7 +1048,7 @@
       }
     },
     "unreal-engine": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1156,7 +1069,7 @@
       }
     },
     "anet": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1174,7 +1087,7 @@
       }
     },
     "ruic-card": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1187,7 +1100,7 @@
       }
     },
     "libtv-cli": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1200,7 +1113,7 @@
       }
     },
     "godot": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1218,7 +1131,7 @@
       }
     },
     "blender": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1231,7 +1144,7 @@
       }
     },
     "unity": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1244,7 +1157,7 @@
       }
     },
     "jev-decisions": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1254,7 +1167,7 @@
       }
     },
     "image-generation": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1264,7 +1177,7 @@
       }
     },
     "video-generation": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1274,7 +1187,7 @@
       }
     },
     "happyhorse-video": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1284,7 +1197,7 @@
       }
     },
     "rfauto": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1328,7 +1241,7 @@
       }
     },
     "hyper3d-3d": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1338,7 +1251,7 @@
       }
     },
     "meshy-3d": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
@@ -1348,7 +1261,7 @@
       }
     },
     "hi3d-3d": {
-      "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9",
+      "sha": "e2598ac7a48399b7a9181283aa396ec6b9aeef0f",
       "components": {
         "skills": [
           {
