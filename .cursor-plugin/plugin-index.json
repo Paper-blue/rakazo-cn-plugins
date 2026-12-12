@@ -1,7 +1,7 @@
 {
   "plugins": {
     "bailian-enhanced-search": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -11,7 +11,7 @@
       }
     },
     "dashscope-websearch": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -21,7 +21,7 @@
       }
     },
     "dingtalk-aitable-oauth": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -31,7 +31,7 @@
       }
     },
     "glm-web-reader": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -41,7 +41,7 @@
       }
     },
     "glm-web-search": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -51,7 +51,7 @@
       }
     },
     "glm-zread": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -61,7 +61,7 @@
       }
     },
     "tencent-docs": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -71,7 +71,7 @@
       }
     },
     "tencent-yuanbao-search": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -81,7 +81,7 @@
       }
     },
     "wps-365-calendar": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -91,7 +91,7 @@
       }
     },
     "wps-365-dbsheet": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -101,7 +101,7 @@
       }
     },
     "wps-365-docs": {
-      "sha": "0fb657854d38b616b5f341931cae662f8f3ffdfe",
+      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
       "components": {
         "mcpServers": [
           {
@@ -111,7 +111,7 @@
       }
     },
     "volcengine-core": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
           {
@@ -144,9 +144,12 @@
       }
     },
     "volcengine-ark": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
+          {
+            "description": "skill"
+          },
           {
             "description": "skill"
           }
@@ -154,7 +157,7 @@
       }
     },
     "volcengine-storage": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
           {
@@ -170,9 +173,12 @@
       }
     },
     "volcengine-database": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
+          {
+            "description": "skill"
+          },
           {
             "description": "skill"
           },
@@ -183,7 +189,7 @@
       }
     },
     "volcengine-containers-middleware": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
           {
@@ -193,7 +199,7 @@
       }
     },
     "volcengine-security": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
           {
@@ -206,7 +212,7 @@
       }
     },
     "volcengine-identity-access-control": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
           {
@@ -215,8 +221,27 @@
         ]
       }
     },
+    "volcengine-ecs-compute": {
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
+      "components": {
+        "skills": [
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          }
+        ]
+      }
+    },
     "volcengine-service-support": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
           {
@@ -244,9 +269,46 @@
       }
     },
     "volcengine-network": {
-      "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
       "components": {
         "skills": [
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          }
+        ]
+      }
+    },
+    "volcengine-opc": {
+      "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
+      "components": {
+        "skills": [
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
+          {
+            "description": "skill"
+          },
           {
             "description": "skill"
           },

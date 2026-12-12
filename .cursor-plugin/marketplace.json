@@ -166,7 +166,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-core"
       },
       "description": "火山引擎：Core Volcengine discovery, documentation search, CLI operations, troubleshooting, and voluntary community feedback skills.",
@@ -180,7 +180,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-ark"
       },
       "description": "火山引擎：Work with Volcengine Ark models through the official Ark CLI: choose models and check prices, manage API Keys and endpoints, run inference and generation, and t",
@@ -194,7 +194,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-storage"
       },
       "description": "火山引擎：Operate Volcengine storage products and data with product-specific tools.",
@@ -208,7 +208,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-database"
       },
       "description": "火山引擎：Build and operate database-backed applications on Volcengine managed database platforms, and query and manage Context Search scenes, data, and agents through th",
@@ -222,7 +222,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-containers-middleware"
       },
       "description": "火山引擎：Deploy and manage Volcengine serverless, container, and middleware application runtimes.",
@@ -236,7 +236,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-security"
       },
       "description": "火山引擎：Assess security and compliance posture, query audit logs, and manage CloudTrail for Volcengine accounts and resources.",
@@ -250,10 +250,24 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-identity-access-control"
       },
       "description": "火山引擎：Design and establish Volcengine landing zones, organizations, identity, account factories, and governance baselines.",
+      "category": "code",
+      "keywords": [
+        "火山引擎"
+      ]
+    },
+    {
+      "name": "volcengine-ecs-compute",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/volcengine/volcengine-agent-toolkit",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
+        "path": "plugins/volcengine-ecs-compute"
+      },
+      "description": "火山引擎：Explain ECS product rules, select and price instances, diagnose ECS issues, and coordinate cloud resource changes.",
       "category": "code",
       "keywords": [
         "火山引擎"
@@ -264,7 +278,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-service-support"
       },
       "description": "火山引擎：Support FORCE conference attendance, route product transactions (purchase, price enquiry, unsubscribe), prepare and deploy applications, manage infrastructure a",
@@ -278,10 +292,24 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "619bb9bd06374f57b4a34819c72340cbce019764",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
         "path": "plugins/volcengine-network"
       },
       "description": "火山引擎：Operate and troubleshoot Volcengine networking products using product-specific workflows.",
+      "category": "code",
+      "keywords": [
+        "火山引擎"
+      ]
+    },
+    {
+      "name": "volcengine-opc",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/volcengine/volcengine-agent-toolkit",
+        "sha": "cf2810f5b13259ca32fffefe40b410dc67c90edc",
+        "path": "plugins/volcengine-opc"
+      },
+      "description": "火山引擎：面向个人开发者的火山引擎创意上云工厂。支持从产品想法或已有代码出发，完成应用开发、云资源部署、应用发布与服务运维。用户明确选择 volcengine-opc 后，按需执行完整流程或其中一个阶段。Volcengine OPC helps solo developers build applications and dep",
       "category": "code",
       "keywords": [
         "火山引擎"
