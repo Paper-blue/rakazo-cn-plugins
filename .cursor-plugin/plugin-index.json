@@ -1,7 +1,7 @@
 {
   "plugins": {
     "bailian-enhanced-search": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -11,7 +11,7 @@
       }
     },
     "dashscope-websearch": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -21,7 +21,7 @@
       }
     },
     "dingtalk-aitable-oauth": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -31,7 +31,7 @@
       }
     },
     "glm-web-reader": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -41,7 +41,7 @@
       }
     },
     "glm-web-search": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -51,7 +51,7 @@
       }
     },
     "glm-zread": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -61,7 +61,7 @@
       }
     },
     "tencent-docs": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -71,7 +71,7 @@
       }
     },
     "tencent-yuanbao-search": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -81,7 +81,7 @@
       }
     },
     "wps-365-calendar": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -91,7 +91,7 @@
       }
     },
     "wps-365-dbsheet": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -101,7 +101,7 @@
       }
     },
     "wps-365-docs": {
-      "sha": "f84a8618d2011c04e6b33ba4de4b78559c308b04",
+      "sha": "abf58bfe89d7d172e5b087a991c19fa31f249e36",
       "components": {
         "mcpServers": [
           {
@@ -376,7 +376,7 @@
       }
     },
     "writing-zh": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
       "components": {
         "skills": [
           {
@@ -395,24 +395,9 @@
       }
     },
     "dev-tools": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
       "components": {
         "skills": [
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
-          {
-            "description": "skill"
-          },
           {
             "description": "skill"
           },
@@ -429,7 +414,7 @@
       }
     },
     "agents-dev": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
       "components": {
         "skills": [
           {
@@ -451,7 +436,7 @@
       }
     },
     "claude-md-management": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
       "components": {
         "skills": [
           {
@@ -461,51 +446,12 @@
         "commands": [
           {
             "description": "command"
-          }
-        ]
-      }
-    },
-    "hookify": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
-      "components": {
-        "skills": [
-          {
-            "description": "skill"
-          }
-        ],
-        "agents": [
-          {
-            "description": "agent"
-          }
-        ],
-        "commands": [
-          {
-            "description": "command"
-          },
-          {
-            "description": "command"
-          },
-          {
-            "description": "command"
-          },
-          {
-            "description": "command"
-          }
-        ]
-      }
-    },
-    "cloudflare-email": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
-      "components": {
-        "skills": [
-          {
-            "description": "skill"
           }
         ]
       }
     },
     "semantic-linter": {
-      "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
       "components": {
         "skills": [
           {

@@ -362,7 +362,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
         "path": "writing-zh"
       },
       "description": "SumSec：Chinese writing tools: humanizer-zh (de-AIify text), eli5-zh (audience-tailored explanations), ste-zh (ASD-STE100 result reporting), and sumsec-illustrations.",
@@ -376,10 +376,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
         "path": "dev-tools"
       },
-      "description": "SumSec：Developer tools: git-commit-pr, context7-cli/mcp/find-docs, Ponytail minimal-solution skills, and frontend-design.",
+      "description": "SumSec：Developer tools: git-commit-pr, context7-cli/find-docs, and frontend-design.",
       "category": "code",
       "keywords": [
         "SumSec"
@@ -390,7 +390,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
         "path": "agents-dev"
       },
       "description": "SumSec：Agent 开发生态：skill-creator、claude-agents-symlink、skill-optimizer、multi-platform-plugin-guide、workflow-skill-creator。",
@@ -404,7 +404,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
         "path": "claude-md-management"
       },
       "description": "SumSec：Maintain and improve CLAUDE.md files: audit quality (claude-md-improver) and capture session learnings (/revise-claude-md).",
@@ -414,39 +414,11 @@
       ]
     },
     {
-      "name": "hookify",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
-        "path": "hookify"
-      },
-      "description": "SumSec：Create hooks to prevent unwanted behaviors by analyzing conversation patterns. Supports regex matching, multiple event types, and interactive rule management.",
-      "category": "code",
-      "keywords": [
-        "SumSec"
-      ]
-    },
-    {
-      "name": "cloudflare-email",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
-        "path": "cloudflare-email"
-      },
-      "description": "SumSec：Cloudflare temp mail agent skill for reading inbox messages, fetching parsed mail, and sending email with an Address JWT.",
-      "category": "productivity",
-      "keywords": [
-        "SumSec"
-      ]
-    },
-    {
       "name": "semantic-linter",
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "036ac14a0a53fe0023e3ecc3379dc26cc383839b",
+        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
         "path": "semantic-linter"
       },
       "description": "SumSec：Detects semantic trap words and wide-boundary wording in Skill, Prompt, and Agent instruction files.",
