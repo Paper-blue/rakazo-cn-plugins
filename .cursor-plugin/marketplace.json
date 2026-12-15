@@ -166,7 +166,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-core"
       },
       "description": "火山引擎：Core Volcengine discovery, documentation search, CLI operations, troubleshooting, and voluntary community feedback skills.",
@@ -180,7 +180,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-ark"
       },
       "description": "火山引擎：Work with Volcengine Ark models through the official Ark CLI: choose models and check prices, manage API Keys and endpoints, run inference and generation, and t",
@@ -194,7 +194,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-storage"
       },
       "description": "火山引擎：Operate Volcengine storage products and data with product-specific tools.",
@@ -208,7 +208,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-database"
       },
       "description": "火山引擎：Build and operate database-backed applications and long-term memory on Volcengine managed database platforms, and query and manage Context Search scenes, data, ",
@@ -222,7 +222,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-containers-middleware"
       },
       "description": "火山引擎：Deploy and manage Volcengine serverless, container, and middleware application runtimes.",
@@ -236,7 +236,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-security"
       },
       "description": "火山引擎：Assess security and compliance posture, query audit logs, and manage CloudTrail for Volcengine accounts and resources.",
@@ -250,7 +250,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-identity-access-control"
       },
       "description": "火山引擎：Design and establish Volcengine landing zones, organizations, identity, account factories, and governance baselines.",
@@ -264,7 +264,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-ecs-compute"
       },
       "description": "火山引擎：Explain ECS product rules, select and price instances, diagnose ECS issues, and coordinate cloud resource changes.",
@@ -278,7 +278,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-service-support"
       },
       "description": "火山引擎：Support FORCE conference attendance, route product transactions (purchase, price enquiry, unsubscribe), prepare and deploy applications, manage infrastructure a",
@@ -292,10 +292,24 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-network"
       },
       "description": "火山引擎：Operate and troubleshoot Volcengine networking products using product-specific workflows.",
+      "category": "code",
+      "keywords": [
+        "火山引擎"
+      ]
+    },
+    {
+      "name": "volcengine-video",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/volcengine/volcengine-agent-toolkit",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
+        "path": "plugins/volcengine-video"
+      },
+      "description": "火山引擎：Query and manage Volcengine Video on Demand through native VE OpenAPI commands.",
       "category": "code",
       "keywords": [
         "火山引擎"
@@ -306,7 +320,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/volcengine/volcengine-agent-toolkit",
-        "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+        "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
         "path": "plugins/volcengine-opc"
       },
       "description": "火山引擎：面向个人开发者的火山引擎创意上云工厂。支持从产品想法或已有代码出发，完成应用开发、云资源部署、应用发布与服务运维。用户明确选择 volcengine-opc 后，按需执行完整流程或其中一个阶段。Volcengine OPC helps solo developers build applications and dep",
@@ -362,7 +376,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+        "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
         "path": "writing-zh"
       },
       "description": "SumSec：Chinese writing tools: humanizer-zh (de-AIify text), eli5-zh (audience-tailored explanations), ste-zh (ASD-STE100 result reporting), and sumsec-illustrations.",
@@ -376,7 +390,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+        "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
         "path": "dev-tools"
       },
       "description": "SumSec：Developer tools: git-commit-pr, context7-cli/find-docs, and frontend-design.",
@@ -390,7 +404,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+        "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
         "path": "agents-dev"
       },
       "description": "SumSec：Agent 开发生态：skill-creator、claude-agents-symlink、skill-optimizer、multi-platform-plugin-guide、workflow-skill-creator。",
@@ -404,7 +418,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+        "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
         "path": "claude-md-management"
       },
       "description": "SumSec：Maintain and improve CLAUDE.md files: audit quality (claude-md-improver) and capture session learnings (/revise-claude-md).",
@@ -418,7 +432,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SummerSec/SumSec-Skills",
-        "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+        "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
         "path": "semantic-linter"
       },
       "description": "SumSec：Detects semantic trap words and wide-boundary wording in Skill, Prompt, and Agent instruction files.",

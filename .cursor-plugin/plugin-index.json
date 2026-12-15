@@ -1,7 +1,7 @@
 {
   "plugins": {
     "bailian-enhanced-search": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -11,7 +11,7 @@
       }
     },
     "dashscope-websearch": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -21,7 +21,7 @@
       }
     },
     "dingtalk-aitable-oauth": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -31,7 +31,7 @@
       }
     },
     "glm-web-reader": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -41,7 +41,7 @@
       }
     },
     "glm-web-search": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -51,7 +51,7 @@
       }
     },
     "glm-zread": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -61,7 +61,7 @@
       }
     },
     "tencent-docs": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -71,7 +71,7 @@
       }
     },
     "tencent-yuanbao-search": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -81,7 +81,7 @@
       }
     },
     "wps-365-calendar": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -91,7 +91,7 @@
       }
     },
     "wps-365-dbsheet": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -101,7 +101,7 @@
       }
     },
     "wps-365-docs": {
-      "sha": "0b7e290eb3943fb33585686376d33bcd216e6e52",
+      "sha": "ba3dc008a4ec28e631b1fa19c50acb15eaf2e96d",
       "components": {
         "mcpServers": [
           {
@@ -111,7 +111,7 @@
       }
     },
     "volcengine-core": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -144,7 +144,7 @@
       }
     },
     "volcengine-ark": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -157,7 +157,7 @@
       }
     },
     "volcengine-storage": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -173,7 +173,7 @@
       }
     },
     "volcengine-database": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -204,7 +204,7 @@
       }
     },
     "volcengine-containers-middleware": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -214,7 +214,7 @@
       }
     },
     "volcengine-security": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -227,7 +227,7 @@
       }
     },
     "volcengine-identity-access-control": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -237,7 +237,7 @@
       }
     },
     "volcengine-ecs-compute": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -256,7 +256,7 @@
       }
     },
     "volcengine-service-support": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -284,7 +284,7 @@
       }
     },
     "volcengine-network": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -305,8 +305,18 @@
         ]
       }
     },
+    "volcengine-video": {
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
+      "components": {
+        "skills": [
+          {
+            "description": "skill"
+          }
+        ]
+      }
+    },
     "volcengine-opc": {
-      "sha": "9af322b3a61abadbf299475d4916d79901765ee4",
+      "sha": "7999d24872e70f8807c1d9bbefc57557a5795b24",
       "components": {
         "skills": [
           {
@@ -391,7 +401,7 @@
       }
     },
     "writing-zh": {
-      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+      "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
       "components": {
         "skills": [
           {
@@ -410,7 +420,7 @@
       }
     },
     "dev-tools": {
-      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+      "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
       "components": {
         "skills": [
           {
@@ -429,7 +439,7 @@
       }
     },
     "agents-dev": {
-      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+      "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
       "components": {
         "skills": [
           {
@@ -451,7 +461,7 @@
       }
     },
     "claude-md-management": {
-      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+      "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
       "components": {
         "skills": [
           {
@@ -466,7 +476,7 @@
       }
     },
     "semantic-linter": {
-      "sha": "918112eddd46c31667e20b029a8e470229e383a0",
+      "sha": "d954db4cbe45c8cfab255eb0cb004e34bc872fa7",
       "components": {
         "skills": [
           {
