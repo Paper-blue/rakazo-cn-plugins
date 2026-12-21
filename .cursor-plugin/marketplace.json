@@ -442,11 +442,30 @@
       ]
     },
     {
+      "name": "360tianyu",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/zai-org/zcode-plugins",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
+        "path": "external_plugins/360tianyu"
+      },
+      "description": "智谱 ZCode：360TianYu OpenAPI skills for application hardening, security scans, task tracking, reports, risk findings, and AI interpretation.",
+      "category": "code",
+      "keywords": [
+        "智谱 ZCode",
+        "360tianyu",
+        "app-hardening",
+        "mobile-security",
+        "openapi",
+        "skills"
+      ]
+    },
+    {
       "name": "cloudbase-skills",
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/cloudbase-skills"
       },
       "description": "智谱 ZCode：CloudBase development skills and MCP integration for building, deploying, and troubleshooting Web, WeChat Mini Program, database, cloud function, CloudRun, stor",
@@ -465,7 +484,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/github"
       },
       "description": "智谱 ZCode：GitHub CLI workflows for commits, pull requests, issues, releases, Actions, repositories, Codespaces, and other GitHub resources.",
@@ -487,7 +506,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/video-agent-kit"
       },
       "description": "智谱 ZCode：一体化视频插件：视频理解与检索研究、剪辑、字幕、口播精简、电影解说与足球/篮球/英雄联盟赛事解说、单集与连续剧视频创作、人物替换，以及从录屏复刻网站/游戏/全栈应用；语音识别、配音与生成服务均通过已登录的 ZCode 账号调用 ZCode ToolHub，全部能力共享一套媒体工具与证据。",
@@ -511,7 +530,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/autoresearch"
       },
       "description": "智谱 ZCode：Autonomous experiment loop for ZCode: set a goal, pick a mechanical metric, and let the agent iterate. It measures, keeps what works, reverts what doesn't, and ",
@@ -531,7 +550,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/gitlab"
       },
       "description": "智谱 ZCode：GitLab CLI workflows based on GitLab's official Agent Skills for merge requests, issues, CI/CD, repositories, releases, and API operations.",
@@ -551,7 +570,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/alibaba-cloud-cli"
       },
       "description": "智谱 ZCode：Alibaba Cloud CLI workflows for credential setup, profile checks, and safe cloud resource operations.",
@@ -572,7 +591,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/lark-cli"
       },
       "description": "智谱 ZCode：Lark CLI workflows for docs, sheets, Base, calendar, messaging, and other SaaS resources with guided setup and OAuth login.",
@@ -594,7 +613,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/tencent-meeting-cli"
       },
       "description": "智谱 ZCode：Tencent Meeting CLI workflows with OAuth2 setup, meeting management, recordings, and attendee reports.",
@@ -613,7 +632,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/dingtalk-cli"
       },
       "description": "智谱 ZCode：DingTalk Workspace CLI workflows with OAuth/device authorization, profile checks, and optional upstream Skills.",
@@ -634,7 +653,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/wecom-cli"
       },
       "description": "智谱 ZCode：WeCom CLI workflows for messages, docs, sheets, mail, calendar, meetings, contacts, and todos with QR authentication.",
@@ -656,7 +675,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/hexin"
       },
       "description": "智谱 ZCode：MCP services for RoyalFlush iFinD stock, global stock, index, fund, and bond data.",
@@ -673,7 +692,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/wind"
       },
       "description": "智谱 ZCode：MCP services for Wind stock, index, fund, bond, economic, document, and analytics data.",
@@ -690,7 +709,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/tianyancha"
       },
       "description": "智谱 ZCode：MCP service for Tianyancha company information queries.",
@@ -707,7 +726,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/sec-search"
       },
       "description": "智谱 ZCode：MCP service for SEC EDGAR filing search and public-company disclosures.",
@@ -726,7 +745,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/finance"
       },
       "description": "智谱 ZCode：Financial research and modeling with 11 Skills, five independent data sources, and local source capture/readback.",
@@ -744,7 +763,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/finance-search"
       },
       "description": "智谱 ZCode：MCP service for financial web, news, and research-material search.",
@@ -762,7 +781,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/obsidian"
       },
       "description": "智谱 ZCode：Obsidian authoring skills from kepano/obsidian-skills: Obsidian Flavored Markdown notes, Bases database views, JSON Canvas boards, vault automation via Obsidian",
@@ -786,7 +805,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/hyper3d-rodin"
       },
       "description": "智谱 ZCode：Turn text or reference images into 3D models, split generated models into parts, and download assets for your project.",
@@ -807,7 +826,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/zcode-mcp-app-dev"
       },
       "description": "智谱 ZCode：Develop MCP Apps for ZCode with official SDKs and a small host-extension reference.",
@@ -821,7 +840,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/excalidraw"
       },
       "description": "智谱 ZCode：让 Agent 生成图形，在对话侧栏用 Excalidraw 编辑、引用选区、继续修改并导出。",
@@ -835,7 +854,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/photocraft"
       },
       "description": "智谱 ZCode：PhotoCraft image editing in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -853,7 +872,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/vectorcraft"
       },
       "description": "智谱 ZCode：VectorCraft vector illustration in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -871,7 +890,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/pdfcraft"
       },
       "description": "智谱 ZCode：PdfCraft PDF editing in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -889,7 +908,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/designcraft"
       },
       "description": "智谱 ZCode：DesignCraft page layout in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -907,7 +926,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/wordcraft"
       },
       "description": "智谱 ZCode：WordCraft word processing in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -925,7 +944,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/gridcraft"
       },
       "description": "智谱 ZCode：GridCraft spreadsheets in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -943,7 +962,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/deckcraft"
       },
       "description": "智谱 ZCode：DeckCraft presentations in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -961,7 +980,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/cadcraft"
       },
       "description": "智谱 ZCode：CADCraft CAD drafting in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -979,7 +998,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/soundcraft"
       },
       "description": "智谱 ZCode：SoundCraft audio editing in a ZCode panel, with workspace file opening and host-mediated exports.",
@@ -997,7 +1016,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/tripo-3d"
       },
       "description": "智谱 ZCode：Generate textured 3D models from text or images, add rigging and animation, simplify meshes, and export assets for games or 3D printing. Requires a mainland Chi",
@@ -1021,7 +1040,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/kicad"
       },
       "description": "智谱 ZCode：KiCad 10 inside the conversation: agents design 2-layer boards from a circuit spec (real KiCad libraries, auto-route, DRC, Gerber/BOM/CPL); the side panel shows",
@@ -1040,7 +1059,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/jupyter-notebook"
       },
       "description": "智谱 ZCode：在对话侧栏打开 Jupyter Notebook：连接已有的 Jupyter Server 或为工作区启动一个，Agent 与用户一起编辑和运行 cell。",
@@ -1054,7 +1073,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/typst-workbench"
       },
       "description": "智谱 ZCode：用你本机的 Typst 在对话侧栏实时预览文档：Agent 改完文件预览即刻更新，查看错误与渲染页面、在预览中标出位置、导出 PDF；你可以选中预览中的文字，连同对应的源码位置发给 Agent。",
@@ -1068,7 +1087,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/zotero"
       },
       "description": "智谱 ZCode：在对话侧栏使用你的 Zotero 文库：搜索与阅读论文和你的高亮，Agent 在 PDF 中标出依据、生成引用与 .bib 文件，并可导入论文、写笔记、整理分类。",
@@ -1082,7 +1101,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/unreal-engine"
       },
       "description": "智谱 ZCode：Build and edit Unreal Engine levels, adjust scene actors, and create and debug Blueprint logic for game prototypes.",
@@ -1100,7 +1119,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/anet"
       },
       "description": "智谱 ZCode：Delegate tasks to other AI agents over A2A through a local AgentNetwork (anet) node: find agents, send and track end-to-end encrypted tasks, settle priced skill",
@@ -1121,7 +1140,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/ruic-card"
       },
       "description": "智谱 ZCode：Holographic collectible-card generator: layered artwork + Blender + Three.js, in two routes - paint the four layers from a description or reference image, or de",
@@ -1145,7 +1164,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/libtv-cli"
       },
       "description": "智谱 ZCode：Official LibTV CLI skill for video creation canvases, workspaces, nodes, models, uploads, and generation workflows.",
@@ -1162,7 +1181,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/godot"
       },
       "description": "智谱 ZCode：Develop games with the official Godot CLI and show each iteration in the original desktop editor.",
@@ -1182,7 +1201,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/blender"
       },
       "description": "智谱 ZCode：Use the official Blender CLI to install or locate Blender, model in visible desktop iterations, and inspect images before refining the same project.",
@@ -1204,7 +1223,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/unity"
       },
       "description": "智谱 ZCode：Build game scenes in Unity, edit objects and assets, write C# scripts, and run and debug gameplay prototypes.",
@@ -1222,7 +1241,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/jev-decisions"
       },
       "description": "智谱 ZCode：Calibrated judgment tools for ZCode agents via the community jev-mcp server: verify claims against evidence, screen untrusted text, classify, decide, and gate t",
@@ -1242,7 +1261,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/image-generation"
       },
       "description": "智谱 ZCode：ZCode 官方生图：用文字生成图片，或按一张参考图改图，结果保存到工作区。",
@@ -1260,7 +1279,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/video-generation"
       },
       "description": "智谱 ZCode：ZCode 官方视频生成：用文字生成短视频，或按参考素材、首尾帧生成，结果保存到工作区。",
@@ -1278,7 +1297,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/happyhorse-video"
       },
       "description": "智谱 ZCode：根据文字或参考图片生成视频，适合制作广告、社媒短片和创意视频。",
@@ -1297,7 +1316,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "external_plugins/rfauto"
       },
       "description": "智谱 ZCode：把 RFAuto 射频/微波 EDA 框架接入 ZCode 会话：提供 208 个 MCP 工具（器件综合、仿真作业、质量门、结果判读），另附一个判读裁判 agent 和 7 张器件技能卡。所有物理数字都出自 RFAuto 确定性内核与求解器，不由模型生成。",
@@ -1321,7 +1340,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/hyper3d-3d"
       },
       "description": "智谱 ZCode：根据文字或参考图片生成 3D 模型，支持低模（Smart Low Poly）、重新贴图、骨骼绑定和预设动画，适合制作角色、道具和 3D 展示素材。",
@@ -1342,7 +1361,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/meshy-3d"
       },
       "description": "智谱 ZCode：根据文字或图片生成 3D 模型，支持贴图、减面、格式转换、人形角色绑骨与预设动画，适合制作游戏资产和 3D 展示素材。",
@@ -1365,7 +1384,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/hi3d-3d"
       },
       "description": "智谱 ZCode：将单张或多视角图片转换为 3D 模型，支持贴图和模型拆件，便于继续编辑或制作 3D 资产。",
@@ -1385,7 +1404,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/jianwei"
       },
       "description": "智谱 ZCode：Search company and bond announcements and IPO review records in Jianwei Data.",
@@ -1402,7 +1421,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/pkulaw"
       },
       "description": "智谱 ZCode：Search Chinese laws, articles and cases in PKULaw and check legal citations.",
@@ -1420,7 +1439,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/fatianshi"
       },
       "description": "智谱 ZCode：Find Chinese contract templates in FaTianShi and prepare documents from a selected template.",
@@ -1437,7 +1456,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/yuandian"
       },
       "description": "智谱 ZCode：Search Chinese laws and case documents in YuanDian.",
@@ -1455,7 +1474,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/legal"
       },
       "description": "智谱 ZCode：Unified legal workflow with 23 skills, seven domestic legal database plugins via ZCode ToolHub, four official overseas legal sources (US federal, EU, Japan, Hon",
@@ -1477,7 +1496,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/mozlen"
       },
       "description": "智谱 ZCode：Query China trademark filings, similarity, status, and IP portfolio data in Mozlen via ZCode ToolHub.",
@@ -1498,7 +1517,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/zai-org/zcode-plugins",
-        "sha": "6d831b8fce2484de959821ceb8ddccc5cec33f0e",
+        "sha": "0e561f2647d6365a8ac0828d5e75dfd9451d2c08",
         "path": "plugins/zhihuiya"
       },
       "description": "智谱 ZCode：Search global patents, patent valuation, dispute risk, landscape analytics, and intangible assets in PatSnap (Zhihuiya) via ZCode ToolHub.",
